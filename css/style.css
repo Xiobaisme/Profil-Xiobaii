@@ -265,3 +265,7 @@ body.menu-open{overflow:hidden}
 @media (max-width:768px){
   .lang{left:auto;right:62px}
 }
+
+/* saat menu HP terbuka, navbar (dan tombol X) harus di atas menu */
+body.menu-open #beranda.hero-red .w{z-index:auto}
+body.menu-open nav{z-index:100}
