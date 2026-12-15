@@ -1,0 +1,59 @@
+/* ===== Hero merah ala referensi ===== */
+#beranda.hero-red{background:var(--red);position:relative;overflow:hidden}
+#beranda.hero-red::before,#beranda.hero-red::after{content:"";position:absolute;z-index:0;pointer-events:none}
+#beranda.hero-red::before{right:-110px;top:34%;width:320px;height:320px;background:#f2444f;border-radius:48% 52% 40% 60%/50% 40% 60% 50%;transform:rotate(20deg)}
+#beranda.hero-red::after{left:-120px;bottom:-60px;width:340px;height:300px;background:#c40d1a;border-radius:55% 45% 60% 40%/45% 55% 45% 55%;transform:rotate(-15deg)}
+#beranda.hero-red .w{position:relative;z-index:1}
+#beranda.hero-red nav{z-index:100}
+
+.hero2{position:relative;display:grid;grid-template-columns:1.5fr 1fr;gap:24px 48px;align-items:center;padding:130px 0 48px}
+.hero2 h1{font-size:clamp(2.3rem,5.6vw,4.4rem);font-weight:800;line-height:1.15;color:var(--dark);text-wrap:balance}
+.pill{display:inline-block;background:var(--dark);color:#fff;font-style:italic;padding:.02em .38em .1em;border-radius:99px;line-height:1.1}
+.hero2-side p{color:var(--dark);font-size:1rem;margin:0 0 20px;max-width:340px}
+.btn-out{display:inline-block;border:1.5px solid var(--dark);border-radius:99px;padding:10px 24px;font:700 .85rem var(--head);color:var(--dark);transition:background .25s,color .25s}
+.btn-out:hover{background:var(--dark);color:#fff}
+
+/* coretan */
+.doodle{position:absolute;fill:none;stroke:var(--dark);stroke-width:2.2;stroke-linecap:round}
+.d1{width:34px;left:-6px;top:92px}
+.d2{width:70px;right:4%;top:150px;opacity:.7}
+
+/* ilustrasi */
+.stage{grid-column:1/-1;position:relative;width:100%;max-width:780px;height:clamp(300px,40vw,400px);margin:16px auto 0}
+.fr{position:absolute;background:#fff;border:3px solid var(--dark);border-radius:16px;box-shadow:6px 6px 0 var(--dark);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;animation:bob 5s ease-in-out infinite}
+.fr svg{width:34px;height:34px;fill:none;stroke:var(--red);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fr b{font:800 .78rem var(--head);color:var(--dark)}
+.f1{left:2%;top:4%;width:22%;height:30%}
+.f2{right:2%;top:2%;width:22%;height:30%;animation-delay:-1.5s}
+.f3{left:28%;top:16%;width:44%;height:64%;align-items:stretch;justify-content:flex-start;gap:0;padding:0;animation-delay:-3s;overflow:hidden}
+.f4{left:5%;bottom:3%;width:22%;height:30%;animation-delay:-2s}
+.f5{right:3%;bottom:5%;width:24%;height:30%;animation-delay:-4s}
+.bar{display:flex;gap:6px;padding:10px 12px;border-bottom:3px solid var(--dark);background:var(--soft)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--dark)}
+.bar i:first-child{background:var(--red)}
+.code{display:flex;flex-direction:column;gap:12px;padding:20px 18px}
+.code span{display:block;height:10px;border-radius:99px;background:#d9dbe1}
+.code span.a{background:var(--red)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.fr{animation:none}}
+
+@media (max-width:768px){
+  .hero2{grid-template-columns:1fr;padding-top:104px}
+  .d2{display:none}
+  .stage{height:320px}
+  .fr svg{width:26px;height:26px}
+}
+
+/* tombol bahasa: ikon bumi, melayang di samping logo, tidak mengubah susunan nav */
+.lang{position:absolute;right:178px;top:50%;transform:translateY(-50%);width:36px;height:36px;padding:0;display:grid;place-items:center;border:1.5px solid var(--dark);background:transparent;border-radius:50%;cursor:pointer;transition:background .25s}
+.lang svg{width:20px;height:20px;fill:none;stroke:var(--dark);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s}
+.lang:hover{background:var(--dark)}
+.lang:hover svg{stroke:#fff}
+@media (max-width:768px){
+  .lang{left:auto;right:62px}
+}
+
+/* saat menu HP terbuka, navbar (dan tombol X) harus di atas menu */
+body.menu-open #beranda.hero-red .w{z-index:auto}
+body.menu-open nav{z-index:100}

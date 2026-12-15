@@ -1,0 +1,8 @@
+/* ===== PARALLAX + PARTIKEL ===== */
+[data-speed]{will-change:transform}
+.fr,.chip,.ico,.pill,.thumb{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}
+.chip{position:absolute;border-radius:48% 52% 45% 55%/50% 45% 55% 50%;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+.bgword{position:absolute;left:0;right:0;top:50%;margin-top:-.5em;text-align:center;white-space:nowrap;
+  font:800 clamp(8rem,32vw,26rem)/1 var(--head);letter-spacing:-.04em;color:rgba(18,20,27,.07);pointer-events:none;z-index:0}
+#tentang.fp{position:relative;overflow:hidden}
+#tentang.fp>section{position:relative;z-index:1}

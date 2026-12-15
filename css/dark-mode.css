@@ -1,0 +1,60 @@
+/* ===== DARK / LIGHT MODE ===== */
+html.dark{color-scheme:dark;--bg:#0f1117;--soft:#171a22;--fg:#f2f3f6;--mute:#a3a9b5;--line:#2a2e3a}
+body{transition:background-color .35s,color .35s}
+
+/* tombol toggle, di kiri tombol bahasa */
+.theme{position:absolute;right:224px;top:50%;transform:translateY(-50%);width:36px;height:36px;padding:0;display:grid;place-items:center;border:1.5px solid var(--fg);background:transparent;border-radius:50%;cursor:pointer;transition:background .25s}
+.theme svg{width:20px;height:20px;fill:none;stroke:var(--fg);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke .25s}
+.theme:hover{background:var(--fg)}
+.theme:hover svg{stroke:var(--bg)}
+.theme .i-sun{display:none}
+html.dark .theme .i-sun{display:block}
+html.dark .theme .i-moon{display:none}
+/* tombol bahasa ikut warna tema */
+.lang{border-color:var(--fg)}
+.lang svg{stroke:var(--fg)}
+.lang:hover{background:var(--fg)}
+.lang:hover svg{stroke:var(--bg)}
+@media (max-width:768px){.theme{right:106px}}
+
+/* navbar */
+html.dark nav{background:rgba(18,20,27,.88)}
+html.dark nav.scrolled{background:rgba(18,20,27,.97)}
+html.dark nav .menu{background:#232734}
+html.dark .menu a:not(.active):hover{background:var(--bg);color:var(--red)}
+
+/* hero: merah jadi merah tua, teks jadi putih */
+html.dark #beranda.hero-red{background:#5e0a12}
+html.dark #beranda.hero-red::before{background:#8a0f1b}
+html.dark #beranda.hero-red::after{background:#3a0509}
+html.dark .bgword{color:rgba(255,255,255,.05)}
+html.dark .hero2 h1{color:#fff}
+html.dark .hero2-side p{color:#f3d9dc}
+html.dark .btn-out{border-color:#fff;color:#fff}
+html.dark .btn-out:hover{background:#fff;color:#5e0a12}
+html.dark .doodle{stroke:#fff}
+
+/* kotak ilustrasi hero */
+html.dark .fr{background:#1b1e27;border-color:#000;box-shadow:6px 6px 0 #000}
+html.dark .fr b{color:var(--fg)}
+html.dark .bar{background:#262a35;border-bottom-color:#000}
+html.dark .bar i{background:#5b6070}
+html.dark .bar i:first-child{background:var(--red)}
+html.dark .code span{background:#2f3441}
+html.dark .code span.a{background:var(--red)}
+html.dark .chip{box-shadow:0 0 0 2px rgba(255,255,255,.25),0 6px 14px rgba(0,0,0,.4)}
+
+/* kartu, kotak kontak, titik navigasi */
+html.dark .card{background:var(--soft);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+html.dark .skills .card:hover{box-shadow:0 14px 30px rgba(0,0,0,.5)}
+html.dark .cta{background:#1d212b;border:1px solid var(--line)}
+html.dark .dots a{background:rgba(255,255,255,.35);box-shadow:0 0 0 2px rgba(0,0,0,.4)}
+html.dark .dots a.on{background:var(--red)}
+html.dark .dots a::after{background:#2a2e3a}
+
+/* footer */
+html.dark .site-footer{background:linear-gradient(180deg,#0f1117 0%,#1a1119 45%,#2b1216 100%)}
+html.dark .foot-hills{filter:brightness(.5)}
+html.dark .foot-big{color:rgba(255,255,255,.22)}
+html.dark .btn-dark{background:#fff;color:#000}
+html.dark .btn-dark:hover{background:var(--red);color:#fff}

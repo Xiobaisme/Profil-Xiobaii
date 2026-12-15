@@ -1,0 +1,29 @@
+/* ===== EFEK SCROLL BARU ===== */
+
+/* judul naik dari balik garis */
+.wm{display:block;overflow:hidden;padding:.06em 0 .14em;margin:-.06em 0 -.14em}
+.wi{display:block;transform-origin:0 100%}
+
+/* foto Tentang: overflow hidden supaya zoom tidak keluar bingkai */
+.frame{overflow:hidden}
+
+/* hover kartu keahlian pakai "top", bukan transform, supaya tidak tabrakan dengan GSAP */
+.skills .card{position:relative;top:0;transition:top .3s,box-shadow .3s}
+.skills .card:hover{transform:none;top:-4px}
+
+/* teks berjalan */
+.marquee{overflow:hidden;white-space:nowrap;background:var(--dark);color:#fff;padding:22px 0}
+.marquee span{display:inline-block;font:800 clamp(2.2rem,7vw,5rem)/1 var(--head);letter-spacing:-.02em}
+.marquee b{color:var(--red);font-weight:800}
+html.dark .marquee{background:#1d212b}
+
+/* Cerita: geser samping (class hscroll ditambah JS, hanya di desktop) */
+html.hscroll #cerita.w{max-width:none;overflow:hidden;padding-block:40px;
+  padding-left:max(16px,calc((100vw - 1040px)/2 + 16px));
+  padding-right:max(16px,calc((100vw - 1040px)/2 + 16px))}
+html.hscroll #cerita .cards{display:flex;flex-wrap:nowrap;gap:24px;width:max-content}
+html.hscroll #cerita .card{flex:0 0 340px}
+html.hscroll #cerita .thumb{aspect-ratio:16/10}
+
+.foot-legal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:10px}
+.foot-legal span{font-size:.75rem;color:var(--mute)}
